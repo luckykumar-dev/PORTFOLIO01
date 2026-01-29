@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- <link rel="stylesheet" href="portfolio.css"> -->
+   <style>/* *body{
+    margin: 0%;
+    padding: 0%;
+  background: linear-gradient(-45deg, #1d2671, #c33764, #0f2027, #203a43);
+  background-size: 400% 400%;
+  animation: gradient 12s ease infinite;
+  color: white;
+}
+@keyframes gradient {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+} */
+ /* Soft Gradient Theme */
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  color: #2b2b2b;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+/* Sections */
+section {
+  background-color: rgba(255,255,255,0.8);
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+/* Section Titles */
+h1 {
+  color: #1d4ed8;
+}
+
+/* Links */
+a {
+  color: #1d4ed8;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Image border */
+.pic img {
+  border-radius: 50%;
+  border: 3px solid #1d4ed8;
+}
+
+/* Footer */
+footer {
+  background-color: #93c5fd;
+  color: #1e3a8a;
+}
+
+
+.header{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 90px;
+    /* padding: 10px; */
+    background-color: rgb(16, 76, 139);
+    color: rgb(248, 243, 237);
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 50px;
+    font-weight: bold;
+}
+.slogan{
+    text-align: center;
+    color: rgb(248, 243, 237);
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-top: 48px;
+    font-family: 'Courier New', Courier, monospace;
+    opacity: 0.9;
+    position: fixed;
+    top: 10px;
+    left: 720px;
+}
+.wrapper{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pic{
+   
+    margin-top: 175px;
+    margin-bottom: 100px;
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius:50%;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+}
+.name{
+    margin-top: 2%;
+    width: 100%;
+    color: rgb(16, 76, 139);
+    font-size: 60px;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: typing 3s steps(15,end) forwards, blink 0.7s infinite;
+}
+@keyframes typing{
+  from{width:0;}
+  to{width:420px;}
+}
+
+@keyframes blink{
+  50%{border-color:transparent;}
+  100%{border-color:transparent;
+}
+}
+.box{
+     width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+h1{
+    text-align: center;
+    background-color:rgb(16, 76, 139);
+    color: aliceblue;
+    text-decoration: underline;
+    border-radius: 20px;
+    width: 30%;
+    height: 37px;
+    margin-left: 35%;
+    padding: 10px;
+}
+
+.about{
+    border: 1px solid black;
+    width: 60%;
+    height: 150px;
+    padding: 10px;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    margin-left: 400px;
+    color :black;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+    transition: transform 0.3s ease;
+}
+.about:hover{
+    transform: scale(1.2);
+}
+.education{
+    border: 1px solid black;
+    width: 60%;
+    height: 100px;
+    padding: 10px;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    margin-left: 400px;
+    color :black;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+     transition: transform 0.3s ease;
+}
+.education:hover{
+    transform: scale(1.2);
+}
+
+.Skills{
+        border: 1px solid black;
+    width: 60%;
+    height: 220px;
+    padding: 10px;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    margin-left: 400px;
+    color :black;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+     transition: transform 0.3s ease;
+}
+.Skills:hover{
+    transform: scale(1.2);
+}
+.projects{
+     border: 1px solid black;
+    width: 60%;
+    height: 70px;
+    padding: 10px;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    margin-left: 400px;
+    color :black;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+     transition: transform 0.3s ease;
+}
+.projects:hover{
+    transform: scale(1.2);
+}
+.certificate{
+     border: 1px solid black;
+    width: 60%;
+    height: 210px;
+    padding: 10px;
+    justify-content: center;
+    background-color: whitesmoke;
+    border-radius: 25px;
+    margin-left: 400px;
+    color :black;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 6px 6px 6px rgb(26, 88, 124);
+     transition: transform 0.3s ease;
+    
+}
+.certificate:hover{
+    transform: scale(1.2);
+}
+a{
+    text-decoration: none;
+    color: black;
+    line-height: 30px;
+}</style>
+</head>
+<body>
+    <div class="header">PORTFOLIO</div>
+      <div class="slogan">Creating Digital Success</div>
+      <div class="wrapper">
+        <div class="pic" style="overflow: hidden;">
+          <img src="2026-01-27_Original.jpg" alt="image" height="300px" width="300px">
+        </div>
+      </div>
+      <section class="box">
+        <div class="name">Hii, I'm Lucky</div>
+      </section>
+      <section>
+        <h1>About Me</h1>
+        <div class="about">
+
+Hey, I’m Lucky — a creative web developer who turns ideas into powerful, high-impact digital products.<br><br>
+
+I believe a website is not just code and colors — it’s your online identity.
+That’s why I design experiences that feel smooth, look premium, and perform lightning fast.<br><br>
+
+From bold UI to clean animations and pixel-perfect layouts, I blend creativity with technology to craft websites that connect, convert, and stand out.
+
+I don’t follow trends.
+I build trends.</div>
+      </section>
+      <section>
+        <h1>Education</h1>
+        <div class="education">
+          <ul>
+            <li>High School Passed in 2023 From Holy Child H.Sec School.</li><br>
+            <li>Intermediate Passed in 2025 From M.M.H.V Inter College.</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h1>Skills</h1>
+        <div class="Skills">
+          <ul>
+            <li>HTML (hypertext markup Language)</li><br>
+            <li>CSS (cascading stylesheet)</li><br>
+            <li>JS (java Script)</li><br>
+            <li>C</li><br>
+            <li>Microsoft Excel(Advanced)</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <h1>Certificates</h1>
+        <div class="certificate">
+          <ul>
+          <li><a href="Word certificate.pdf">MS WORD CERTIFICATE</a></li>
+          <li><a href="Powerpoint Certificate.pdf">POWERPOINT CERTIFICATE</a></li>
+          <li><a href="Excel Certificate.pdf">EXCEL CERTIFICATE</a></li>
+          <li><a href="Access Traning Certificate.pdf">ACCESS CERTIFICATE </a></li>
+          <li><a href="onedrive certificate.pdf">ONEDRIVE CERTIFICATE</a></li>
+          <li><a href="Microsoft 365 certificate.pdf">MICROSOFT CERTIFICATE 365</a></li>
+        </ul>
+        </div>
+      </section>
+      <section>
+        <h1>Projects</h1>
+        <div class="projects"><ul>
+          <li>E-learning Website</li>
+        </ul></div>
+      </section>
+      <section>
+        <h1>Contact</h1>
+        <div class="projects">
+        <ul>
+          <li>Mobile No. +91 8882880238</li>
+          <li>Email- lk7781573@gmail.com</li>
+        </ul>
+        </div>
+      </section>
+      <br>
+      <br>
+      <br>
+      <footer style="display: flex; justify-content: space-evenly; background-color:rgb(16, 76, 139); height: 170px;">
+        <div style="margin-top: 35px; color: azure;">About Us
+        <p>Email-lk7781573@gmail.com</p>
+        <p>Mobile- +91 8882880238</p></div>
+        <div style="margin-top: 35px; color: azure;">
+          Contact Us
+          <p>Instagram - luckyy000.9</p>
+          <p>Facebook - lucky2324</p>
+          <p>Twitter - lucky@Twitter</p>
+        </div>
+      </footer>
+</body>
+</html>
